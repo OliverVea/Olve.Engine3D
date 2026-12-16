@@ -20,9 +20,9 @@ export default pipeline({
   input: M.DeployRequest,
 })
   .onPush(e => ({ repo: e.repository.full_name, sha: e.after }))
-  .stage([source, from => ({ repo: from.input.repo, sha: from.input.sha })])
-  .stage(buildDemoStep)
-  .stage(demo.pages({
+  .stage({ systemName: "source", displayName: "Source" }, [source, from => ({ repo: from.input.repo, sha: from.input.sha })])
+  .stage({ systemName: "build", displayName: "Build" }, buildDemoStep)
+  .stage({ systemName: "prod", displayName: "Production" }, demo.pages({
     name: "publish-demo",
     description: "Publishes the demo to Cloudflare Pages and checks it serves.",
     accountId: DEMO.accountId,
