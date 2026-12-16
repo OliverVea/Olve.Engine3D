@@ -29,4 +29,5 @@ export default pipeline({
     project: DEMO.project,
     apiToken: CLOUDFLARE_API_TOKEN,
     link: DEMO.link,
+    env: "prod",
   }));

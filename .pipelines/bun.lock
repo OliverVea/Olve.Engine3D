@@ -5,7 +5,7 @@
     "": {
       "name": "olve-engine3d-pipeline",
       "dependencies": {
-        "@olivervea/pipelines": "2.0.0-beta.68",
+        "@olivervea/pipelines": "2.0.0-beta.69",
       },
       "devDependencies": {
         "@types/bun": "1.4.3",
@@ -14,7 +14,7 @@
     },
   },
   "packages": {
-    "@olivervea/pipelines": ["@olivervea/pipelines@2.0.0-beta.68", "", { "dependencies": { "zod": "4.6.7" }, "bin": { "olve-dev": "src/dev/cli.ts", "olve-build": "src/build/cli.ts" } }, "sha512-XDQClHxSYZfkXcYjpMdnGoTs65nY2C2YbLWksEXdUqgZih9GgrQzQ/jlA2yow4jNYFEEesueytkb6+oTlLP+Pg=="],
+    "@olivervea/pipelines": ["@olivervea/pipelines@2.0.0-beta.69", "", { "dependencies": { "zod": "4.6.7" }, "bin": { "olve-dev": "src/dev/cli.ts", "olve-build": "src/build/cli.ts" } }, "sha512-6QKn7OCO0j2eNkiB3JMO4KXjA2K8UXj5qfy/rIxz9spuFIkqUEmmKfJwJ4wJdaQDDQVY0sAF82ZP5oLbxthVfg=="],
 
     "@types/bun": ["@types/bun@1.4.3", "", { "dependencies": { "bun-types": "1.4.3" } }, "sha512-N67Pqy8JXbAY/j0tNraS3V5mubGvc6rrrNDmDCtZLlFzccbUJPDb0tvgUBC5q4m8ybkP93Jcn1QB+RYQ6PvBhw=="],
 
